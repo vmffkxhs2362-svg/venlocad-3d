@@ -1,0 +1,27 @@
+name: VenloCAD 3D OSS Integrity CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-oss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify Zero-Tracking MIT Bundle & Structural Engine
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          html = pathlib.Path("index.html").read_text(encoding="utf-8")
+          assert len(html) > 100000, "index.html unexpectedly truncated"
+          for forbidden in ("googletagmanager.com", "pagead2.googlesyndication.com", "ca-pub-", "G-V4RYJBMEDE"):
+              assert forbidden not in html, f"Tracking snippet leaked into MIT OSS edition: {forbidden}"
+          for required in ("computeHydronicHeatingMetrics", "Energieschirm", "Pufferspeicher"):
+              assert required in html, f"Missing v4.0 engineering module: {required}"
+          print("✅ VenloCAD 3D OSS v4.0 verified clean & tracking-free")
+          PY

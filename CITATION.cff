@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "VenloCAD 3D: Parametric Greenhouse Structural, Thermal & Hydronic CAD Engine"
+message: "If you use VenloCAD 3D in research, greenhouse design, or CEA engineering benchmarks, please cite this software."
+type: software
+version: "4.0.0"
+date-released: "2026-12-03"
+license: MIT
+url: "https://inwoovation.com/tools/venlocad-3d.html"
+repository-code: "https://github.com/vmffkxhs2362-svg/venlocad-3d"
+abstract: >-
+  Zero-install, client-side Three.js WebGL parametric CAD, structural, and
+  thermal-hydronic engineering solver for commercial Venlo glasshouses.
+  Implements NEN 3859 / EN 13031-1 / EN 1993-1-1 structural safety verification,
+  Wageningen natural and semi-closed ATU ventilation physics, DIN V 18599 /
+  DIN EN 12831 aluminized thermal screen heat balance, DN51 pipe-rail and
+  mid-canopy vegetation hydronic loop emission, stratified Pufferspeicher
+  buffer tank sizing (H/D >= 3.0, Ri > 10), 1D bin-packing cutting-stock
+  optimization, and browser-side ASCII 2D DXF / 3D GLB / STL export.
+authors:
+  - family-names: "Hwang"
+    given-names: "Inwoo"
+    affiliation: "Inwoovation Engineering Lab"
+keywords:
+  - greenhouse-engineering
+  - venlo-glasshouse
+  - parametric-cad
+  - webgl
+  - din-v-18599
+  - din-en-12831
+  - en-13031-1
+  - nen-3859
+  - hydronic-heating
+  - pufferspeicher
+  - controlled-environment-agriculture
